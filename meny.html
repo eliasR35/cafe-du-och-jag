@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Du & Jag – Meny</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html"><span class="logo"></span><span>Café Du & Jag<small>Fika • Kaffe • Lätt mat</small></span></a>
+        <nav class="links">
+          <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a class="active" href="meny.html">Meny</a>
+          <a href="bageriet.html">Bageriet</a><a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a>
+          <a href="boka.html">Boka</a><a href="kontakt.html">Kontakt</a>
+        </nav>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a class="btn primary" href="boka.html">Boka bord</a>
+          <button class="btn hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Meny</button>
+        </div>
+      </div>
+      <nav id="mobileNav" class="mobile">
+        <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a href="meny.html">Meny</a><a href="bageriet.html">Bageriet</a>
+        <a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a><a href="boka.html">Boka</a><a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Meny</div>
+      <h1>Fika, kaffe & lätt mat</h1>
+      <p class="lead">Byt ut rätterna och priserna när ni vill — jag kan också formatera menyn som “kort” eller “tavla”.</p>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Fika</h2>
+        <p>Hembakat och klassiker.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Kanelbulle</h4><p>Smörig, saftig och nybakad.</p></div><div class="price">45 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Kladdkaka</h4><p>Med lättvispad grädde.</p></div><div class="price">55 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Morotskaka</h4><p>Frosting & kryddor.</p></div><div class="price">59 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Dagens bakverk</h4><p>Fråga oss vad som är i ugnen!</p></div><div class="price">fr. 45 kr</div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Lätt mat</h2>
+        <p>Perfekt till lunch eller en längre fika.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Grillad macka</h4><p>Ost, skinka och senap.</p></div><div class="price">89 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Vegomacka</h4><p>Hummus, rostad paprika, sallad.</p></div><div class="price">89 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Soppa (säsong)</h4><p>Serveras med bröd.</p></div><div class="price">95 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Sallad</h4><p>Grönt, krispigt och mättande.</p></div><div class="price">109 kr</div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Kaffe & dryck</h2>
+        <p>Det du vill ha, som du vill ha det.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Bryggkaffe</h4><p>Påfyllning kan erbjudas.</p></div><div class="price">35 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Cappuccino</h4><p>Krämigt skum.</p></div><div class="price">45 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Latte</h4><p>Mjölk eller växtbaserat.</p></div><div class="price">49 kr</div></div>
+        <div class="menu-item"><div class="menu-dot"></div><div><h4>Te</h4><p>Svart, grönt, ört.</p></div><div class="price">35 kr</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div><div style="display:flex; align-items:center; gap:10px; font-weight:900; color:var(--text);"><span class="logo"></span><span>Café Du & Jag</span></div>
+          <p style="margin:10px 0 0;">© <span id="year"></span> Café Du & Jag</p></div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn" href="galleri.html">Galleri</a>
+          <a class="btn primary" href="boka.html">Boka</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

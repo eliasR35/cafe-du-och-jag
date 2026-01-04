@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Du & Jag – Start</title>
+  <meta name="description" content="Café Du & Jag – hembakat, kaffe och lättare mat i varm miljö." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <span class="logo" aria-hidden="true"></span>
+          <span>
+            Café Du & Jag
+            <small>Fika • Kaffe • Lätt mat</small>
+          </span>
+        </a>
+
+        <nav class="links" aria-label="Huvudmeny">
+          <a class="active" href="index.html">Start</a>
+          <a href="om-oss.html">Om oss</a>
+          <a href="meny.html">Meny</a>
+          <a href="bageriet.html">Bageriet</a>
+          <a href="kaffe.html">Kaffe</a>
+          <a href="galleri.html">Galleri</a>
+          <a href="boka.html">Boka</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a class="btn primary" href="boka.html">Boka bord</a>
+          <button class="btn hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Meny</button>
+        </div>
+      </div>
+
+      <nav id="mobileNav" class="mobile" aria-label="Mobilmeny">
+        <a href="index.html">Start</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="meny.html">Meny</a>
+        <a href="bageriet.html">Bageriet</a>
+        <a href="kaffe.html">Kaffe</a>
+        <a href="galleri.html">Galleri</a>
+        <a href="boka.html">Boka</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">Välkommen</div>
+          <h1>En plats för <span style="color:var(--accent)">du & jag</span> — och riktigt gott fika.</h1>
+          <p class="lead">
+            Café Du & Jag drivs av Elias (31) och Tindra (24). Här hittar du kaffe med omtanke,
+            hembakat från vårt bageri och lättare mat som passar både vardag och helg.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+            <a class="btn primary" href="meny.html">Se menyn</a>
+            <a class="btn" href="galleri.html">Se bilder</a>
+            <a class="btn" href="kontakt.html">Hitta hit</a>
+          </div>
+          <p class="notice">Tips: Jag kan fylla i adress, öppettider och riktiga priser när ni har dem.</p>
+        </div>
+
+        <aside class="hero-card">
+          <img class="img"
+               src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1400&q=80"
+               alt="Kaffe i café" />
+          <div class="meta">
+            <div class="pill"><span>Mejl</span><strong>info@cafeduochjag.se</strong></div>
+            <div class="pill"><span>Öppettider</span><strong>Ex: 09–18</strong></div>
+            <div class="pill"><span>Adress</span><strong>Lägg till adress</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <div>
+          <h2>Det här hittar du hos oss</h2>
+          <p>Tre snabba skäl att kika förbi Café Du & Jag.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Hembakat</h3>
+          <p>Tindra har alltid älskat att baka och laga god mat — vi bakar med hjärta och säsongens smaker.</p>
+        </div>
+        <div class="card">
+          <h3>Kaffe med omtanke</h3>
+          <p>Espresso, latte, brygg — och ett lugnt hörn för samtal, plugg eller en paus.</p>
+        </div>
+        <div class="card">
+          <h3>Varm känsla</h3>
+          <p>Namnet “Du & Jag” handlar om gemenskap: ta med någon du gillar (eller kom själv).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; font-weight:900; color:var(--text);">
+            <span class="logo" aria-hidden="true"></span>
+            <span>Café Du & Jag</span>
+          </div>
+          <p style="margin:10px 0 0;">© <span id="year"></span> Café Du & Jag</p>
+          <small class="dim">info@cafeduochjag.se</small>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn" href="meny.html">Meny</a>
+          <a class="btn primary" href="boka.html">Boka</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

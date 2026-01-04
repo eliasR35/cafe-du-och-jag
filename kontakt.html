@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Du & Jag – Kontakt</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html"><span class="logo"></span><span>Café Du & Jag<small>Fika • Kaffe • Lätt mat</small></span></a>
+        <nav class="links">
+          <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a href="meny.html">Meny</a><a href="bageriet.html">Bageriet</a>
+          <a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a><a href="boka.html">Boka</a><a class="active" href="kontakt.html">Kontakt</a>
+        </nav>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a class="btn primary" href="boka.html">Boka bord</a>
+          <button class="btn hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Meny</button>
+        </div>
+      </div>
+      <nav id="mobileNav" class="mobile">
+        <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a href="meny.html">Meny</a><a href="bageriet.html">Bageriet</a>
+        <a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a><a href="boka.html">Boka</a><a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Kontakt</div>
+      <h1>Hitta hit</h1>
+      <p class="lead">Fyll i adress och öppettider så ser sidan “klar” ut direkt.</p>
+    </section>
+
+    <section class="form-wrap">
+      <div class="info-box">
+        <img class="img"
+             src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1400&q=80"
+             alt="Karta och kaffe" />
+        <div class="pill"><span>E-post</span><strong>info@cafeduochjag.se</strong></div>
+        <div class="pill"><span>Adress</span><strong>Lägg till adress</strong></div>
+        <div class="pill"><span>Öppettider</span><strong>Lägg till tider</strong></div>
+        <p class="notice">Vill ni ha Google Maps här? Ge mig er adress så lägger jag in en karta.</p>
+      </div>
+
+      <div class="info-box">
+        <h3 style="margin:0 0 10px; font-size:16px;">Snabbkontakt</h3>
+        <p class="notice" style="margin-top:0;">
+          För bokning: använd sidan <a style="text-decoration:underline;" href="boka.html">Boka</a> eller mejla oss.
+        </p>
+        <div class="pill"><span>Mejl</span><strong>info@cafeduochjag.se</strong></div>
+        <div class="pill"><span>Telefon</span><strong>Lägg till nummer</strong></div>
+        <div class="pill"><span>Instagram</span><strong>@cafeduochjag</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div><div style="display:flex; align-items:center; gap:10px; font-weight:900; color:var(--text);"><span class="logo"></span><span>Café Du & Jag</span></div>
+          <p style="margin:10px 0 0;">© <span id="year"></span> Café Du & Jag</p></div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn" href="galleri.html">Galleri</a>
+          <a class="btn primary" href="boka.html">Boka</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

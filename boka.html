@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Du & Jag – Boka</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html"><span class="logo"></span><span>Café Du & Jag<small>Fika • Kaffe • Lätt mat</small></span></a>
+        <nav class="links">
+          <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a href="meny.html">Meny</a><a href="bageriet.html">Bageriet</a>
+          <a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a><a class="active" href="boka.html">Boka</a><a href="kontakt.html">Kontakt</a>
+        </nav>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a class="btn primary" href="boka.html">Boka bord</a>
+          <button class="btn hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Meny</button>
+        </div>
+      </div>
+      <nav id="mobileNav" class="mobile">
+        <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a href="meny.html">Meny</a><a href="bageriet.html">Bageriet</a>
+        <a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a><a href="boka.html">Boka</a><a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Boka</div>
+      <h1>Boka bord</h1>
+      <p class="lead">Just nu är detta en enkel förfrågan. Jag kan koppla den till e-post eller ett bokningssystem senare.</p>
+    </section>
+
+    <section class="form-wrap">
+      <form id="bookingForm">
+        <div>
+          <label for="name">Namn</label>
+          <input id="name" name="name" autocomplete="name" placeholder="Ditt namn" required />
+        </div>
+        <div>
+          <label for="phone">Telefon</label>
+          <input id="phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="07x-xxx xx xx" required />
+        </div>
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+          <div>
+            <label for="date">Datum</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div>
+            <label for="time">Tid</label>
+            <input id="time" name="time" type="time" required />
+          </div>
+        </div>
+        <div>
+          <label for="guests">Antal gäster</label>
+          <select id="guests" name="guests">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+            <option>6</option><option>7</option><option>8</option><option>9</option><option>10+</option>
+          </select>
+        </div>
+        <div>
+          <label for="msg">Önskemål</label>
+          <textarea id="msg" name="msg" placeholder="Allergier, barnstol, fönsterbord…"></textarea>
+        </div>
+        <button class="btn primary" type="submit">Skicka bokningsförfrågan</button>
+        <p class="notice" id="formNotice" aria-live="polite"></p>
+      </form>
+
+      <div class="info-box">
+        <img class="img"
+             src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1400&q=80"
+             alt="Caféinteriör" />
+        <div class="pill"><span>Mejl</span><strong>info@cafeduochjag.se</strong></div>
+        <div class="pill"><span>Telefon</span><strong>Lägg till nummer</strong></div>
+        <p class="notice">Vill ni hellre ha “Ring nu”-knapp på mobil? Jag fixar.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div><div style="display:flex; align-items:center; gap:10px; font-weight:900; color:var(--text);"><span class="logo"></span><span>Café Du & Jag</span></div>
+          <p style="margin:10px 0 0;">© <span id="year"></span> Café Du & Jag</p></div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn" href="kontakt.html">Kontakt</a>
+          <a class="btn primary" href="meny.html">Meny</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

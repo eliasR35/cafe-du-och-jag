@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Du & Jag – Bageriet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html"><span class="logo"></span><span>Café Du & Jag<small>Fika • Kaffe • Lätt mat</small></span></a>
+        <nav class="links">
+          <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a href="meny.html">Meny</a>
+          <a class="active" href="bageriet.html">Bageriet</a><a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a>
+          <a href="boka.html">Boka</a><a href="kontakt.html">Kontakt</a>
+        </nav>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a class="btn primary" href="boka.html">Boka bord</a>
+          <button class="btn hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Meny</button>
+        </div>
+      </div>
+      <nav id="mobileNav" class="mobile">
+        <a href="index.html">Start</a><a href="om-oss.html">Om oss</a><a href="meny.html">Meny</a><a href="bageriet.html">Bageriet</a>
+        <a href="kaffe.html">Kaffe</a><a href="galleri.html">Galleri</a><a href="boka.html">Boka</a><a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Bageriet</div>
+      <h1>Hembakat med kärlek</h1>
+      <p class="lead">Tindra har alltid älskat att baka och laga god mat — här är vårt hjärta i caféet.</p>
+    </section>
+
+    <section class="form-wrap">
+      <div class="info-box">
+        <img class="img"
+             src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1400&q=80"
+             alt="Bakning och deg" />
+        <div class="pill"><span>Från ugnen</span><strong>Dagens bakverk</strong></div>
+        <p class="notice">Lägg in “dagens” på en liten skylt på startsidan också om ni vill.</p>
+      </div>
+
+      <div class="info-box">
+        <img class="img"
+             src="https://images.unsplash.com/photo-1509440159598-8b9f5f1f2f6d?auto=format&fit=crop&w=1400&q=80"
+             alt="Kanelbullar" />
+        <div class="pill"><span>Populärt</span><strong>Kanelbullar & kakor</strong></div>
+        <p class="notice">Säg vilka bakverk ni vill ha så skriver jag en “Bageri”-meny med priser.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="grid-3">
+        <div class="card"><h3>Smaker</h3><p>Klassiker + nya säsongsvarianter.</p></div>
+        <div class="card"><h3>Allergener</h3><p>Vi kan märka gluten/laktos/nötter tydligt.</p></div>
+        <div class="card"><h3>Beställningar</h3><p>Tårtor, fikabröd och catering vid förfrågan.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div><div style="display:flex; align-items:center; gap:10px; font-weight:900; color:var(--text);"><span class="logo"></span><span>Café Du & Jag</span></div>
+          <p style="margin:10px 0 0;">© <span id="year"></span> Café Du & Jag</p></div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn" href="meny.html">Meny</a>
+          <a class="btn primary" href="kontakt.html">Kontakt</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+ 
